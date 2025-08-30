@@ -14,8 +14,6 @@ export default function Home() {
         <h1 className="text-5xl z-[30] md:text-7xl lg:text-8xl  font-playwrite mb-2 tracking-widest dark:text-gray-200 ">ANUPAM</h1>
         <p className="text-xl md:text-2xl animate-pulse">Mr. Pharmacist</p>
 
-        {/* <p className="text-6xl z-[30] md:text-7xl lg:text-[150px] lg:pl-80 font-playwrite mb-2">Anshika</p>
-        <p className="text-2xl lg:pl-72 ">Frontend developer</p> */}
       </div>
       <div className='order-3 flex gap-1 mt-10 md:mt-20 mb-10 items-baseline text-base'>
         <p>Scroll down</p>
